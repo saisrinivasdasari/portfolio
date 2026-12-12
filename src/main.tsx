@@ -4,6 +4,10 @@ import App from './App.tsx';
 import { HeroV2Preview } from './components/preview/HeroV2Preview.tsx';
 import './index.css';
 
+if (typeof window !== 'undefined' && window.location.pathname === '/hero-v2') {
+  window.history.replaceState(null, '', '/');
+}
+
 const isLegacyV1 =
   typeof window !== 'undefined' &&
   (window.location.pathname === '/v1' ||
