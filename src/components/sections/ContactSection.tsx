@@ -63,8 +63,8 @@ export const ContactSection: React.FC = () => {
     {
       icon: <Mail size={24} />,
       title: 'Email',
-      content: 'saisrinivasdasari2000@gmail.com',
-      link: 'mailto:saisrinivasdasari2000@gmail.com',
+      content: 'saisrinivasdasari2003@gmail.com',
+      link: 'mailto:saisrinivasdasari2003@gmail.com',
     },
     {
       icon: <Phone size={24} />,

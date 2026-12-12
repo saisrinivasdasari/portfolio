@@ -21,7 +21,7 @@ export const HeroSection: React.FC = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2, duration: 0.5 }}
             >
-              Frontend Developer
+              Full-Stack Developer — React.js & Next.js
             </motion.span>
             
             <motion.h1 
@@ -39,7 +39,7 @@ export const HeroSection: React.FC = () => {
               animate={{ opacity: 1 }}
               transition={{ delay: 0.5, duration: 0.8 }}
             >
-              Crafting sleek, responsive, and user-first interfaces with modern web tech.            
+              Building 15+ responsive business websites and full-stack platforms with React, Next.js, TypeScript, secure auth, and payment integrations.
             </motion.p>
             
             <motion.div 

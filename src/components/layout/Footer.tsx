@@ -13,7 +13,7 @@ export const Footer: React.FC = () => {
           <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/>
         </svg>
       ), url: 'https://twitter.com', label: 'Twitter' },
-    { icon: <Mail size={20} />, url: 'mailto:Saisrinivasdasari2000@gmail.com', label: 'Email' },
+    { icon: <Mail size={20} />, url: 'mailto:saisrinivasdasari2003@gmail.com', label: 'Email' },
   ];
   
   return (
@@ -21,9 +21,9 @@ export const Footer: React.FC = () => {
       <div className="container-custom">
         <div className="flex flex-col md:flex-row justify-between items-center">
           <div className="mb-6 md:mb-0">
-            <h3 className="text-2xl font-bold text-primary-500 mb-2">Portfolio</h3>
+            <h3 className="text-2xl font-bold text-primary-500 mb-2">Sai Srinivas Dasari</h3>
             <p className="text-gray-600 dark:text-gray-400 max-w-md">
-              Creating beautiful, functional, and accessible digital experiences.
+              Full-Stack Developer building scalable web applications, booking platforms, and seamless user experiences.
             </p>
           </div>
           
@@ -49,7 +49,7 @@ export const Footer: React.FC = () => {
             </div>
             
             <p className="text-gray-600 dark:text-gray-400 text-sm">
-              &copy; {currentYear} Portfolio. All rights reserved.
+              &copy; {currentYear} Sai Srinivas Dasari. All rights reserved.
             </p>
           </div>
         </div>
